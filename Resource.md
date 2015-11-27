@@ -7,14 +7,14 @@ It has a set of Ajax API to expose different life-cycles of an Ajax request, all
 
 # Content
 - [register](#register-options-)
+  - [interceptRequest] (#register-options-)
+  - [interceptResponse] (#register-options-)
 - [get](#get-resroucename-)
 - From the instance
   - [set](#resourceset-key-data-)
   - [get](#resourceget-key-)
   - [hasBeenUpdated](#resourcehasbeenupdated-)
   - [sendRequest] (#resourcesendrequest-options-callback-)
-  - [interceptRequest] (#resourceinterceptrequest-callback-)
-  - [interceptResponse] (#resourceinterceptresponse-callback-)
   - [encodeUrlParam] (#resourceencodeurlparam-urlparam-)
 
 # API
@@ -30,17 +30,25 @@ Register a resource instance using options.name as key
 | ------------- | ------------------- | --------------------------------------- |
 | options       | Object(key, value)  | See below                               |
 
-| Options Key     | Type                | Description                                                |
-| --------------- | ------------------- | ---------------------------------------------------------- |
-| name (required) | String              | Key used to namespace the resource                         |
-| cacheSize       | Number              | Set size of LruCache. Default to 0 (unlimited cache space) |
-| Any             | Any                 | Any props/methods will be extended to the resource instance|
+| Options Key       | Type                | Description                                                |
+| ----------------- | ------------------- | ---------------------------------------------------------- |
+| name (required)   | String              | Key used to namespace the resource                         |
+| cacheSize         | Number              | Set size of LruCache. Default to 0 (unlimited cache space) |
+| interceptRequest  | Function            | Intercept the request object being it is sent              |
+| interceptResponse | Function            | Intercept the response object before passing to the success callback|
+| Any               | Any                 | Any props/methods will be extended to the resource instance|
 
 Sample:
 ```js
 Trio.Resource.register({
     name: 'Messages',
-    cacheSize: 5000
+    cacheSize: 5000,
+    interceptRequest: function(request) {
+        request.setHeader('CSRF-KEY', '1');
+    },
+    interceptResponse: function(response) {
+        return JSON.parse(response.text);
+    }
 });
 ```
 ***
@@ -117,43 +125,6 @@ Messages.sendRequest({
     url: 'https://api.com/messages'
 }, function(data) {
     // data from backend
-});
-```
-***
-#### resource.interceptRequest( callback )
-Intercept the request object being it is sent
-
-| Parameters    | Type                | Description                                                  |
-| ------------- | ------------------- | ------------------------------------------------------------ |
-| callback      | Function            | Function to interact with request before it is sent          |
-
-Sample:
-```js
-Trio.Resource.register({
-    name: 'Users',
-    interceptRequest: function(request) {
-        request.setHeader('CSRF-KEY', '1');
-    }
-});
-```
-***
-#### resource.interceptResponse( callback )
-Intercept the response object before passing to the success callback in sendRequest
-
-| Parameters    | Type                | Description                                                    |
-| ------------- | ------------------- | -------------------------------------------------------------- |
-| callback      | Function            | Function to interact with response passing it to next callback |
-
-Sample:
-```js
-Trio.Resource.register({
-    name: 'Users',
-    interceptRequest: function(request) {
-        request.setHeader('CSRF-KEY', '1');
-    },
-    interceptResponse: function(response) {
-        return JSON.parse(response.text);
-    }
 });
 ```
 ***
