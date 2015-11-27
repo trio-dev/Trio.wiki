@@ -5,8 +5,8 @@ A Framework for Building App with Web Components
 * [Module] (https://github.com/chikeichan/Trio/wiki/Module)
 * [Resource] (https://github.com/chikeichan/Trio/wiki/Resource)
 * [Factory] (https://github.com/chikeichan/Trio/wiki/Factory)
-* Component
-* Renderer
+* [Renderer] (https://github.com/chikeichan/Trio/wiki/Renderer)
 * Stylizer
+* Component
 * Service
 
