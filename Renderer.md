@@ -13,12 +13,14 @@ Instead of storing a virtual DOM for diff-ing, Trio.Renderer diff each DOM node 
   - [render] (#templaterender-data-)
   - [addClass] (#templateaddclass-classname-)
   - [attr] (#templateattr-name-value-)
+  - [text] (#templatetext-stringorfunction-)
   - [style] (#templatestyle-name-value-)
   - [if] (#templateif-valueorfunction-)
   - [else] (#templateelse-)
   - [each] (#templateeach-arrayorfunction-)
   - [done] (#templatedone-)
   - [data] (#templatedata-data-)
+  - [patch] (#templatepatch-root-data-)
 
 # API
 The following methods are accessed through:
@@ -116,6 +118,28 @@ template.render();
 Generate:
 ```html
 <input id="some-id" disabled="true"></input>
+```
+***
+#### template.text( stringOrFunction )
+Add text content to open tag
+
+| Parameter          | Type            | Description                                                        |
+| -----------------  | --------------- | ------------------------------------------------------------------ |
+| stringOrFunction   | String/Funciton | String or Funtion that returns a string                            |
+
+Sample:
+```js
+var template = Trio.Renderer.createTemplate();
+
+template.open('span')
+            .text('Hello!')
+        .close();
+
+template.render();
+```
+Generate:
+```html
+<span>Hello!</span>
 ```
 ***
 #### template.style( name, value )
@@ -262,6 +286,57 @@ Generate:
 </x-foo>
 ```
 ***
+#### template.patch( root, data )
+Diff root node against new DOM rendered with data, and update what's necessary
+
+| Parameter        | Type                  | Description                                                        |
+| ---------------- | --------------------- | ------------------------------------------------------------------ |
+| root             | HTML Node             | root node to start diffing                                         |
+| data             | Any                   | Data to render new DOM with                                        |
+
+Sample:
+```js
+var template = Trio.Renderer.createTemplate();
+
+template.open('div.business-card')
+            .open('span.name').text(function(d){ return d.name; }).close()
+            .if(function(d) { return d.address; })
+                .open('span.address-containner')
+                    .open('span').text('Address:').close()
+                    .open('span.address').text(function(d) { return d.address; }).close()
+                .close()
+            .done()
+        .close();
+
+var root = template.render({
+    name: 'Jacky',
+    address: '123 4th St'
+});
+```
+Generate:
+```html
+<!-- Original render -->
+<div class="business-card">
+    <span class="name">Jacky</span>
+    <span class="address-container">
+        <span>Address:</span>
+        <span class="address">123 4th St</span>
+    </span>
+</div>
+```
+
+```js
+template.patch(root, {
+    name: 'John Doe'
+});
+```
+
+```html
+<!-- After patch -->
+<div class="business-card">
+    <span class="name">John Doe</span>
+</div>
+```
 
 
 
