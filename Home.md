@@ -6,7 +6,7 @@ A Framework for Building App with Web Components
 * [Resource] (https://github.com/chikeichan/Trio/wiki/Resource)
 * [Factory] (https://github.com/chikeichan/Trio/wiki/Factory)
 * [Renderer] (https://github.com/chikeichan/Trio/wiki/Renderer)
-* Stylizer
+* [Stylizer] (https://github.com/chikeichan/Trio/wiki/Stylizer)
 * Component
 * Service
 
