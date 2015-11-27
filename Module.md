@@ -16,7 +16,7 @@ All methods are accessed through
 ```js
 Trio.Module.*
 ```
-
+***
 #### import( modules )
 Returns a promise which is fulfilled with modules value when all modules are imported.
 
@@ -35,7 +35,7 @@ Trio.Module.import({
     var moduleTwo = imported.moduleTwo;
 });
 ```
-
+***
 #### export( moduleName, exportCallback )
 Cache return value of exportCallback with moduleName as it's key
 
@@ -56,7 +56,7 @@ Trio.Module.export('Car', function() {
     return Car;
 });
 ```
-
+***
 #### and.export( moduleName, exportCallback )
 Provide a simple interface to import and export synchronously
 
