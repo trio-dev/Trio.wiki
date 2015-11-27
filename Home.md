@@ -2,7 +2,7 @@
 A Framework for Building App with Web Components
 
 #Table of Content
-* Module
+* [Module] (https://github.com/chikeichan/Trio/wiki/Module)
 * Resource
 * Factory
 * Component
