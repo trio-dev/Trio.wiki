@@ -325,12 +325,14 @@ Generate:
 </div>
 ```
 
+Patch:
 ```js
 template.patch(root, {
     name: 'John Doe'
 });
 ```
 
+Update DOM:
 ```html
 <!-- After patch -->
 <div class="business-card">
