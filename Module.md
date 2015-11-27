@@ -4,7 +4,7 @@ Module is designed for the following purposes:
  2. Provide a single point of entry for the application
  3. Simplify build process
 
-Trio.Module loads modules synchronously, and is smart enough to cache module values so that dependencies that are required for many modules will only be loaded once. HTTP/2 will help make script loading more efficient without the need for concatenation. However, a gulp-trio-concat task will be made available in the future to concat all Trio files into one file providing a single point of entry.
+Trio.Module loads modules synchronously, and is smart enough to cache module values so that dependencies that are required for many modules will only be loaded once. HTTP/2 will help make script loading more efficient without the need for concatenation. However, a gulp-trio-concat task will be made available in the future to concat all Trio files into one file using just one point of entry.
 
 # Content
 - [import](#import-modules-)
