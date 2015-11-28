@@ -11,3 +11,4 @@ A Framework for Building App with Web Components
 * Service
 
 # Architecture Diagram
+![](https://raw.githubusercontent.com/wiki/chikeichan/Trio/img/Trio_Architecture.png)
