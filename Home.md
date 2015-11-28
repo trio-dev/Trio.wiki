@@ -1,7 +1,7 @@
-#Trio
+# Trio
 A Framework for Building App with Web Components
 
-#Table of Content
+# Table of Content
 * [Module] (https://github.com/chikeichan/Trio/wiki/Module)
 * [Resource] (https://github.com/chikeichan/Trio/wiki/Resource)
 * [Factory] (https://github.com/chikeichan/Trio/wiki/Factory)
@@ -10,3 +10,4 @@ A Framework for Building App with Web Components
 * [Component] (https://github.com/chikeichan/Trio/wiki/Component#componentpatch-data-)
 * Service
 
+# Architecture Diagram
