@@ -16,6 +16,7 @@ It has a set of Ajax API to expose different life-cycles of an Ajax request, all
   - [hasBeenUpdated](#resourcehasbeenupdated-)
   - [sendRequest] (#resourcesendrequest-options-callback-)
   - [encodeUrlParam] (#resourceencodeurlparam-urlparam-)
+  - [Signal API] (https://github.com/chikeichan/Trio/wiki/Signal)
 
 # API
 The following methods are accessed through:
