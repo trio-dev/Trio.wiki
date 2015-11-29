@@ -1,4 +1,3 @@
-# Factory
 Trio.Factory is designed to act as the 'M' in a traditional-MVC framework. It provide a simple interface to synchronize with Trio.Resource.
 
 Still under current development. Upcoming features:
