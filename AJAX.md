@@ -1,4 +1,3 @@
-# AJAX
 Trio.AJAX provides a way to intercept all network request globally.
 
 # Content
