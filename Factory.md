@@ -9,6 +9,7 @@ Still under current development. Upcoming features:
 - [extend](#extend-options-)
 - From an instance
   - [sync] (#factorysync--resourcename-mappingfunction-)
+  - [Signal API] (https://github.com/chikeichan/Trio/wiki/Signal)
 
 # API
 The following methods are accessed through:
