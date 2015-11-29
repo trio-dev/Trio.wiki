@@ -14,7 +14,7 @@ An MVC Framework around Web Component
   * [Service] (https://github.com/chikeichan/Trio/wiki/Service)
 * Extra
   * [AJAX] (https://github.com/chikeichan/Trio/wiki/AJAX)
-  * Signal
+  * [Signal] (https://github.com/chikeichan/Trio/wiki/Signal)
 
 
 
