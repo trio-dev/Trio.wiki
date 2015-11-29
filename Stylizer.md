@@ -1,4 +1,3 @@
-# Stylizer
 Trio.Stylizer is a post-compiler for CSS. It provides a set of API in JavaScript to generate CSS text easily. It has features such as variables and mixins, similar to other CSS pre-compilers.
 
 # Content
