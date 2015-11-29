@@ -1,4 +1,3 @@
-# Resource
 Trio.Resource is designed to:
  1. Cache data from backend, and only send request when necessary
  2. Act as a single source of truth for all services
