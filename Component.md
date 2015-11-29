@@ -8,6 +8,7 @@ Trio.Component provides a set of API to easily create Web Components. On top of 
     - [getData] (#componentgetdata-datakey-)
     - [createElement] (#componentcreateelement-data-)
     - [patch] (#componentpatch-data-)
+    - [Signal API] (https://github.com/chikeichan/Trio/wiki/Signal)
 
 # API
 All methods are accessed through
