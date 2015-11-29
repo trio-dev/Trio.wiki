@@ -1,4 +1,3 @@
-# Trio
 An MVC Framework around Web Component
 
 # Table of Content
