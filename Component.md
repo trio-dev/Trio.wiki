@@ -1,4 +1,3 @@
-# Component
 Trio.Component provides a set of API to easily create Web Components. On top of that, it also surfaced a binded patch method from Trio.Renderer to allow easy patching of shadowDOM.
 
 # Content
