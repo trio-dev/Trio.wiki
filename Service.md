@@ -1,4 +1,3 @@
-# Service
 Trio.Service is designed to be the service layer for a module. Components and Factories within the same service will be able to pick up the signal from each other. Life cycle for a service is exposed as different callbacks to allow better control over how a service should behave in different stages.
 
 # Content
