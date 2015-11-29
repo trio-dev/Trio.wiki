@@ -3,6 +3,9 @@ Trio.Service is designed to be the service layer for a module. Components and Fa
 
 # Content
 - [extend](#extend-options-)
+  - [onReady] (#extend-options-)
+  - [onStart] (#extend-options-)
+  - [onStop] (#extend-options-)
 - API of a Service
   - [start] (#servicestart-options-)
   - [stop] (#servicestop-options-)
@@ -22,11 +25,11 @@ Returns a constructor with options extended to its prototype
 | ------------- | ------------------- | --------------------------------------- |
 | options       | Object(key, value)  | See Below                               |
 
-| Options       | Type                | Description                                                    |
-| ------------- | ------------------- | -------------------------------------------------------------- |
-| onReady       | Function( options ) | Invoke on instantiation of service, options from instantiation |
-| onStart       | Function( options ) | Invoke on start of service, options from service.start         |
-| onStop        | Function( options ) | Invoke on termination of service, options from service.stop    |
+| Options       | Type                 | Description                                                    |
+| ------------- | -------------------- | -------------------------------------------------------------- |
+| onReady       | Function( options )  | Invoke on instantiation of service, options from instantiation |
+| onStart       | Function( options )  | Invoke on start of service, options from service.start         |
+| onStop        | Function( options )  | Invoke on termination of service, options from service.stop    |
 
 
 
