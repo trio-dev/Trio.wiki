@@ -7,6 +7,7 @@ Trio.Service is designed to be the service layer for a module. Components and Fa
   - [start] (#servicestart-options-)
   - [stop] (#servicestop-options-)
   - [implement] (#serviceimplement-instance-)
+  - [Signal API] (https://github.com/chikeichan/Trio/wiki/Signal)
 
 # API
 All methods are accessed through
