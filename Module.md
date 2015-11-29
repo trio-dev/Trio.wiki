@@ -1,4 +1,3 @@
-# Module
 Trio.Module is designed for the following purposes:
  1. Enable developer to easily write modularized code
  2. Provide a single point of entry for the application
