@@ -11,7 +11,7 @@ An MVC Framework around Web Component
   * [Component] (https://github.com/chikeichan/Trio/wiki/Component#componentpatch-data-)
 * Controller
   * [Module] (https://github.com/chikeichan/Trio/wiki/Module)
-  * Service
+  * [Service] (https://github.com/chikeichan/Trio/wiki/Service)
 * Extra
   * AJAX
   * Signal
