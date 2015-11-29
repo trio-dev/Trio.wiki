@@ -1,4 +1,3 @@
-# Signal
 Signal is Trio's implementation of an event system. Instead of having multiple instance sharing the same event bus object, Trio puts a small event bus (signal) in all of its instances, and expose a set of API for each signals to connect with each other. When a signal emits an event (pulse), only those signals that are connected to it will react.
 
 # Content
