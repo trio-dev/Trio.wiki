@@ -27,9 +27,9 @@ Returns a constructor with options extended to its prototype
 
 | Options       | Type                 | Description                                                    |
 | ------------- | -------------------- | -------------------------------------------------------------- |
-| onReady       | Function( options )  | Invoke on instantiation of service, options from instantiation |
-| onStart       | Function( options )  | Invoke on start of service, options from service.start         |
-| onStop        | Function( options )  | Invoke on termination of service, options from service.stop    |
+| onReady       | Function(options)  | Invoke on instantiation of service, options from instantiation |
+| onStart       | Function(options)  | Invoke on start of service, options from service.start         |
+| onStop        | Function(options)  | Invoke on termination of service, options from service.stop    |
 
 
 
