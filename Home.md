@@ -20,4 +20,4 @@ An MVC Framework around Web Component
 
 
 # Architecture Diagram
-![](https://raw.githubusercontent.com/wiki/chikeichan/Trio/img/Trio_Architecture.png)
+![](https://raw.githubusercontent.com/wiki/trio-dev/Trio/img/Trio_Architecture.png)
