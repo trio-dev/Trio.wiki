@@ -3,18 +3,18 @@ An MVC Framework around Web Component
 
 # Table of Content
 * Model
-  * [Resource] (https://github.com/chikeichan/Trio/wiki/Resource)
-  * [Factory] (https://github.com/chikeichan/Trio/wiki/Factory)
+  * [Resource] (https://github.com/trio-dev/Trio/wiki/Resource)
+  * [Factory] (https://github.com/trio-dev/Trio/wiki/Factory)
 * View
-  * [Renderer] (https://github.com/chikeichan/Trio/wiki/Renderer)
-  * [Stylizer] (https://github.com/chikeichan/Trio/wiki/Stylizer)
-  * [Component] (https://github.com/chikeichan/Trio/wiki/Component#componentpatch-data-)
+  * [Renderer] (https://github.com/trio-dev/Trio/wiki/Renderer)
+  * [Stylizer] (https://github.com/trio-dev/Trio/wiki/Stylizer)
+  * [Component] (https://github.com/trio-dev/Trio/wiki/Component#componentpatch-data-)
 * Controller
-  * [Module] (https://github.com/chikeichan/Trio/wiki/Module)
-  * [Service] (https://github.com/chikeichan/Trio/wiki/Service)
+  * [Module] (https://github.com/trio-dev/Trio/wiki/Module)
+  * [Service] (https://github.com/trio-dev/Trio/wiki/Service)
 * Extra
-  * [AJAX] (https://github.com/chikeichan/Trio/wiki/AJAX)
-  * [Signal] (https://github.com/chikeichan/Trio/wiki/Signal)
+  * [AJAX] (https://github.com/trio-dev/Trio/wiki/AJAX)
+  * [Signal] (https://github.com/trio-dev/Trio/wiki/Signal)
 
 
 
