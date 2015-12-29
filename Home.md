@@ -1,5 +1,5 @@
 # Trio
-Frontend Framework that allows for React-like DOM diffing and functional rendering with Web Componentjs
+Frontend Framework that allows for React-like DOM diffing and functional rendering with Web Components
 
 # Table of Content
 * Model
