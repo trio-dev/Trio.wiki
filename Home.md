@@ -1,5 +1,5 @@
 # Trio
-An MVC Framework around Web Component
+Frontend Framework that allows for React-like DOM diffing and functional rendering with Web Componentjs
 
 # Table of Content
 * Model
